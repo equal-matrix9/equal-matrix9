@@ -8,7 +8,7 @@ Building systems that go beyond tutorials — from scratch, with intent.
 
 ## About
 
-I'm a first-year CS student specializing in AI/ML with a focused long-term goal: graduate, research at a top global institution, and meaningful work at the frontier of AI.
+I'm a second-year CS student specializing in AI/ML with a focused long-term goal: graduate, research at a top global institution, and meaningful work at the frontier of AI.
 
 My approach is simple — pick hard problems, build real systems, understand every line. No framework black boxes.
 
